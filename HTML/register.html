@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-US">
+	<head>
+	<meta charset="UTF-8">
+		<title>Omnieat | Register</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link href="https://fonts.googleapis.com/css2?family=Sofia&family=Yeseva+One&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../CSS/mystyle.css">
+	</head>
+	
+<body>
+		<nav class="navhead">		
+				<ul>
+					<li><a href="../index.html">Home</a></li>
+					<li><a href="../HTML/gallery.html">Gallery</a></li>
+					<li><a href="../HTML/about.html">About Us</a></li>
+					<li><a href="../HTML/contact.html">Contact</a></li>
+					<li><a href="../HTML/register.html">Register</a></li>
+					<li><a href="../HTML/login.html">Login</a></li>
+				
+				</ul>
+		</nav>	
+		<img src="../IMG/logo.png" alt="Omnieat logo" class="center"><!-- site logo-->
+		
+	<div class="membership-form">
+	<h1>Membership Registration</h1>
+	<h2>Want to become a member and have your restaurant promoted on the website? Then register below.</h2>
+	<h2>Once your registration information meets all the requirements, it will be processed and a representative will contact you within 3 business days.</h2>
+	
+	<form action="../HTML/success.html" target="_blank" method="get"><!-- form for registration that calls the success page -->
+	<fieldset><!--fieldset and legend for basic information-->
+		<legend>Basic:</legend>
+		<br>
+		<label for="title">Title:</label> <select id="title" name="title">
+			<option>Mrs</option>
+			<option>Mr</option>
+			<option>Dr</option>
+			<option>Sir</option>
+			<option>Lady</option>
+			<option>Ms</option>
+			</select>
+		<label for="name">Name:</label>
+			<input  type="text" id="name" name="name" placeholder="your first name" size="25" required >
+			<input type="text" id="lastname" name="lastname" placeholder="your last name" size="25" required><br><br>
+		<label for="phone">Phone:</label>
+			<input type="tel" id="phone" name="phone" placeholder="416-555-0123" required >
+			<br>
+			<br>
+		<label for="E-mail">E-mail:</label>
+			<input type="email" id="E-mail" name="email" size="25" placeholder="my@example.com" required><br><br>
+		</fieldset>
+		<fieldset><!--fieldset and legend for personal information-->
+		<legend>Personal:</legend><br>
+		<label for="birthday">Birthday:</label><br>
+			<input type="date" id="birthday" name="birthday" size="25"  required><br><br>
+		<p>Gender:</p>
+			<input type="radio" id="male" name="gender" value="Male">
+		<label for="male">Male</label><br>
+			<input type="radio" id="female" name="gender" value="Female">
+		<label for="female">Female</label>
+		
+			<p> Do you own a relatively new restaurant?</p>
+			<input type="radio" id="new-yes" name="new_restaurant" value="Yes">
+		<label for="new-yes">Yes</label><br>	
+		<input type="radio" id="new-no" name="new_restaurant" value="No">
+		<label for="new-no">No</label><br>
+		
+		<p> For the safety of future customers, please answer the following questions.</p><br>
+			<p>Do you have a restaurant business license?</p>
+			<input type="radio" id="license-yes" name="has_license" value="Yes">
+		<label for="license-yes">Yes</label><br>
+			<input type="radio" id="license-no" name="has_license" value="No">
+		<label for="license-no">No</label>
+		
+			<p>What type of business license do you have?</p>
+			<input type="checkbox" name="license_type" value="alcohol"> Alcohol license <br>
+			<input type="checkbox" name="license_type" value="food-service"> Food Service License <br> 
+			<input type="checkbox" name="license_type" value="occupancy"> Certificate of Occupancy <br>
+			<input type="checkbox" name="license_type" value="all">All of the above <br><br>
+			<p>Are you willing to pay a reasonable fee to promote your restaurant via this website?</p>
+			
+			<input type="radio" id="fee-yes" name="pay_fee" value="Yes">
+		<label for="fee-yes">Yes</label><br>	
+			<input type="radio" id="fee-no" name="pay_fee" value="No">
+		<label for="fee-no">No</label><br><br>
+			<p><input type="submit" value="Submit">
+		   <input type="reset" value="Clear"></p>
+	</fieldset>		
+	</form>	
+	
+	</div>
+	
+	<footer><!--site footer -->
+	<span>Copyright &copy; Omnieat</span>
+	</footer>
+</body>
+
+</html>	
